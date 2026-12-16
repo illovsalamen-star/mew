@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>cat.exe</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@1,9..144,300&family=VT323&display=swap"><link rel="stylesheet" href="style.css"></head>
+<body><main><h1>Ти знайшов кота</h1><div class="win"><div class="bar">cat.exe</div><div class="body"><pre id="c" aria-label="кіт танцює"></pre><p style="margin-top:14px">Танцює. Але це лише відео. Справжній файл тут:</p><a class="dl" href="cat.mp4" download>Завантажити cat.mp4</a></div></div></main><script src="app.js"></script><script>const f=[` /\\_/\\
+( o.o )
+ > ^ <
+ /| |\\
+  d b`,` /\\_/\\
+( ^.^ )
+ > ^ <
+ \\| |/
+  b d`];let i=0;const c=document.getElementById('c');setInterval(()=>c.textContent=f[i^=1],400);c.textContent=f[0];</script></body></html>
